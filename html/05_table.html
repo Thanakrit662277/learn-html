@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+    <style>
+      table {
+        border: 1px solid black;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid black;
+        padding: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Table</h1>
+    <table border="1">
+      <tr>
+        <!-- td{row1 data$}*3 -->
+        <td>row1 data1</td>
+        <td>row1 data2</td>
+        <td>row1 data3</td>
+      </tr>
+
+      <table>
+        <tr>
+          <th>ชื่อ</th>
+          <th>อายุ</th>
+          <th>เมือง</th>
+        </tr>
+
+        <tr>
+          <td>สม</td>
+          <td>14</td>
+          <td>ชล</td>
+        </tr>
+      </table>
+    </table>
+    <h3>รวมเชล colspan rowspan</h3>
+    <p>col แนวนอน</p>
+    <p>row แนวตั้ง</p>
+
+    <table>
+      <tr>
+        <th>ชื่อ</th>
+        <th colspan="2">เบอ</th>
+      </tr>
+
+      <tr>
+        <td>สม</td>
+        <td>345525534525</td>
+        <td>5453532553534</td>
+      </tr>
+
+      <table>
+      <tr>
+        <th>ชื่อ</th>
+        <th>รายละเอียด</th>
+      </tr>
+      <tr>
+        <td rowspan="2">สม</td>
+        <td>23</td>
+      </tr>
+      <tr>
+        <td>เมืองกรุง</td>
+      </tr>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body>
+    <form action="">
+      <fieldset>
+        <div>
+          <input type="text" name="text" id="text" />
+        </div>
+
+        <div>
+          <label for="password">type password</label><br />
+          <input type="password" name="password" id="password" />
+        </div>
+
+        <div>
+          <label for="email">type email</label><br />
+          <input type="email" name="email" id="email" />
+        </div>
+
+        <div>
+          <label for="number">type number</label><br />
+          <input type="number" name="number" id="number" />
+        </div>
+
+        <div>
+          <label for="date">type date</label><br />
+          <input type="date" name="date" id="date" />
+        </div>
+
+        <div>
+          <label for="time">type time</label><br />
+          <input type="time" name="time" id="time" />
+        </div>
+
+        <div>
+          <label for="color">type color</label><br />
+          <input type="color" name="color" id="color" />
+        </div>
+
+        <div>
+          <label for="range">type range</label><br />
+          <input type="range" name="range" id="range" />
+        </div>
+
+        <div>
+          <label for="search">type search</label><br />
+          <input type="search" name="search" id="search" />
+        </div>
+
+        <div>
+          <label for="tel">type tel</label><br />
+          <input type="tel" name="tel" id="tel" />
+        </div>
+
+        <div>
+          <label for="url">type url</label><br />
+          <input type="url" name="url" id="url" placeholder="your url" />
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Radio and Checkbox</legend>
+
+        <div>
+          <strong>เพศ radio เลือกได้ 1</strong>
+          <br />
+
+          <div>
+            <input type="radio" name="gender" id="male" />
+            <label for="male">ชาย</label>
+          </div>
+
+          <div>
+            <input type="radio" name="gender" id="female" />
+            <label for="female">หญิง</label>
+          </div>
+
+          <strong>Checkbox</strong>
+          <br />
+
+          <div>
+            <input type="checkbox" name="sport" id="swim" />
+            <label for="swim">ว่ายน้ำ</label>
+          </div>
+
+          <div>
+            <input type="checkbox" name="sport" id="run" />
+            <label for="run">วิ่ง</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>select and textarea</legend>
+        <div>
+          <label for="education">การศึกษา</label>
+          <br />
+          <select name="" id="education">
+            <optgroup label="มัธยม">
+              <!-- option{ม $}*4 -->
+              <option value="">ม 1</option>
+              <option value="">ม 2</option>
+              <option value="">ม 3</option>
+              <option value="">ม 4</option>
+            </optgroup>
+          </select>
+
+          <div>
+            <label for="message">message</label>
+            <br />
+            <textarea
+              name=""
+              id="message"
+              rows="5"
+              cols="50"
+              placeholder="ข้อความที่นี่"
+            ></textarea>
+          </div>
+        </div>
+      </fieldset>
+
+      <button type="submit">submit</button>
+      <br />
+      <button type="reset">reset</button>
+      <br />
+      <button type="button" onclick="alert('คุณคลิ๊กปุ่ม')">button</button>
+    </form>
+  </body>
+</html>
